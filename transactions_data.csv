@@ -1,0 +1,501 @@
+transaction_id,hour,platform,channel,provider,status,failure_reason,error_code,amount,currency,latency_ms
+TXN-10000,15,Android,Bank Transfer,Clearing Node C,Success,None,000,32.15,USD,1313
+TXN-10001,22,Web,Bank Transfer,Bank Gateway A,Success,None,000,39.83,USD,2059
+TXN-10002,19,iOS,Bank Transfer,Wallet Hub B,Success,None,000,15.32,USD,2737
+TXN-10003,18,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,148.33,USD,4169
+TXN-10004,9,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,54.12,USD,2755
+TXN-10005,9,iOS,Digital Wallet,Wallet Hub B,Success,None,000,21.2,USD,1317
+TXN-10006,3,iOS,Digital Wallet,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,59.03,USD,4711
+TXN-10007,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,43.99,USD,3445
+TXN-10008,18,iOS,Bank Transfer,Bank Gateway A,Success,None,000,303.37,USD,4746
+TXN-10009,19,Android,Digital Wallet,Bank Gateway A,Success,None,000,151.01,USD,4573
+TXN-10010,2,Web,Bank Transfer,Bank Gateway A,Success,None,000,137.12,USD,1931
+TXN-10011,23,iOS,Bank Transfer,Wallet Hub B,Success,None,000,197.22,USD,2395
+TXN-10012,20,Android,Bank Transfer,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,39.92,USD,4341
+TXN-10013,10,Android,Digital Wallet,Bank Gateway A,Success,None,000,50.89,USD,2815
+TXN-10014,10,Web,Bank Transfer,Clearing Node C,Success,None,000,97.24,USD,672
+TXN-10015,10,iOS,Digital Wallet,Bank Gateway A,Success,None,000,47.74,USD,2671
+TXN-10016,14,Web,Bank Transfer,Bank Gateway A,Failed,Inter-Bank Sync Error,ERR_SYNC_502,67.27,USD,2988
+TXN-10017,17,iOS,Digital Wallet,Clearing Node C,Success,None,000,118.29,USD,4485
+TXN-10018,16,Android,Digital Wallet,Wallet Hub B,Success,None,000,296.06,USD,2582
+TXN-10019,14,Android,Bank Transfer,Bank Gateway A,Success,None,000,114.04,USD,3316
+TXN-10020,18,Android,Digital Wallet,Bank Gateway A,Success,None,000,35.89,USD,3180
+TXN-10021,9,Android,Bank Transfer,Bank Gateway A,Failed,Server Timeout,ERR_TMO_504,142.14,USD,3688
+TXN-10022,14,Web,Digital Wallet,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,95.73,USD,2110
+TXN-10023,15,iOS,Bank Transfer,Wallet Hub B,Success,None,000,30.54,USD,1342
+TXN-10024,16,iOS,Bank Transfer,Clearing Node C,Failed,Inter-Bank Sync Error,ERR_SYNC_502,258.96,USD,4538
+TXN-10025,20,Web,Digital Wallet,Clearing Node C,Success,None,000,127.89,USD,4610
+TXN-10026,10,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,65.98,USD,3292
+TXN-10027,17,Android,Bank Transfer,Clearing Node C,Success,None,000,22.29,USD,3000
+TXN-10028,18,iOS,Digital Wallet,Wallet Hub B,Success,None,000,49.43,USD,3735
+TXN-10029,3,Android,Bank Transfer,Bank Gateway A,Success,None,000,10.0,USD,1523
+TXN-10030,18,Web,Bank Transfer,Wallet Hub B,Success,None,000,278.44,USD,3329
+TXN-10031,10,iOS,Digital Wallet,Bank Gateway A,Success,None,000,52.31,USD,3646
+TXN-10032,4,Web,Digital Wallet,Clearing Node C,Success,None,000,104.75,USD,1948
+TXN-10033,22,iOS,Bank Transfer,Clearing Node C,Success,None,000,92.42,USD,1651
+TXN-10034,23,Android,Bank Transfer,Bank Gateway A,Success,None,000,184.97,USD,2975
+TXN-10035,20,Web,Digital Wallet,Clearing Node C,Success,None,000,63.26,USD,3275
+TXN-10036,14,iOS,Digital Wallet,Wallet Hub B,Success,None,000,39.64,USD,1742
+TXN-10037,6,Android,Bank Transfer,Bank Gateway A,Failed,Peak Hour Congestion,ERR_CONG_429,17.25,USD,2248
+TXN-10038,19,Web,Digital Wallet,Clearing Node C,Success,None,000,125.91,USD,2990
+TXN-10039,16,Web,Bank Transfer,Bank Gateway A,Success,None,000,64.91,USD,3480
+TXN-10040,8,iOS,Bank Transfer,Wallet Hub B,Success,None,000,51.07,USD,2497
+TXN-10041,17,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,31.55,USD,4076
+TXN-10042,3,iOS,Bank Transfer,Clearing Node C,Success,None,000,34.12,USD,1078
+TXN-10043,21,Android,Bank Transfer,Wallet Hub B,Success,None,000,78.69,USD,2585
+TXN-10044,12,iOS,Digital Wallet,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,147.68,USD,2856
+TXN-10045,18,Web,Digital Wallet,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,49.56,USD,2828
+TXN-10046,14,Web,Digital Wallet,Bank Gateway A,Success,None,000,28.77,USD,2996
+TXN-10047,17,iOS,Digital Wallet,Bank Gateway A,Success,None,000,26.64,USD,3570
+TXN-10048,17,iOS,Bank Transfer,Wallet Hub B,Success,None,000,71.76,USD,3700
+TXN-10049,10,Web,Bank Transfer,Clearing Node C,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,250.13,USD,2594
+TXN-10050,23,Android,Bank Transfer,Wallet Hub B,Success,None,000,47.33,USD,2598
+TXN-10051,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,75.67,USD,3631
+TXN-10052,22,iOS,Digital Wallet,Bank Gateway A,Failed,Inter-Bank Sync Error,ERR_SYNC_502,123.94,USD,3372
+TXN-10053,21,Web,Bank Transfer,Wallet Hub B,Success,None,000,55.97,USD,2532
+TXN-10054,18,iOS,Bank Transfer,Clearing Node C,Success,None,000,78.62,USD,2729
+TXN-10055,22,Android,Digital Wallet,Clearing Node C,Success,None,000,10.0,USD,1596
+TXN-10056,6,Web,Digital Wallet,Bank Gateway A,Success,None,000,145.18,USD,2727
+TXN-10057,10,iOS,Digital Wallet,Bank Gateway A,Success,None,000,34.56,USD,628
+TXN-10058,3,Web,Digital Wallet,Clearing Node C,Success,None,000,344.85,USD,2864
+TXN-10059,15,iOS,Bank Transfer,Wallet Hub B,Success,None,000,42.69,USD,2416
+TXN-10060,16,iOS,Bank Transfer,Bank Gateway A,Success,None,000,206.68,USD,3213
+TXN-10061,13,iOS,Digital Wallet,Bank Gateway A,Failed,Peak Hour Congestion,ERR_CONG_429,219.87,USD,3040
+TXN-10062,20,Android,Bank Transfer,Clearing Node C,Success,None,000,56.15,USD,3982
+TXN-10063,15,Android,Bank Transfer,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,41.42,USD,3921
+TXN-10064,13,Web,Bank Transfer,Clearing Node C,Success,None,000,79.14,USD,1315
+TXN-10065,17,iOS,Digital Wallet,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,104.02,USD,3269
+TXN-10066,9,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,22.82,USD,2831
+TXN-10067,20,Android,Digital Wallet,Wallet Hub B,Success,None,000,69.52,USD,4012
+TXN-10068,4,iOS,Bank Transfer,Bank Gateway A,Success,None,000,808.22,USD,2265
+TXN-10069,23,Android,Bank Transfer,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,14.92,USD,2447
+TXN-10070,20,iOS,Bank Transfer,Clearing Node C,Success,None,000,63.18,USD,2740
+TXN-10071,10,Web,Digital Wallet,Wallet Hub B,Success,None,000,60.52,USD,1382
+TXN-10072,0,iOS,Bank Transfer,Bank Gateway A,Success,None,000,43.36,USD,3353
+TXN-10073,20,iOS,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,110.23,USD,4891
+TXN-10074,19,Android,Digital Wallet,Clearing Node C,Success,None,000,63.82,USD,3924
+TXN-10075,19,iOS,Digital Wallet,Bank Gateway A,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,39.07,USD,4364
+TXN-10076,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,159.57,USD,2867
+TXN-10077,4,Android,Bank Transfer,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,60.1,USD,3642
+TXN-10078,15,Web,Bank Transfer,Bank Gateway A,Success,None,000,28.15,USD,2420
+TXN-10079,8,Web,Bank Transfer,Wallet Hub B,Success,None,000,78.83,USD,2080
+TXN-10080,20,Android,Digital Wallet,Clearing Node C,Success,None,000,40.61,USD,4367
+TXN-10081,18,Android,Digital Wallet,Bank Gateway A,Success,None,000,149.64,USD,2937
+TXN-10082,15,Android,Digital Wallet,Clearing Node C,Success,None,000,173.61,USD,1755
+TXN-10083,4,Android,Bank Transfer,Clearing Node C,Success,None,000,92.51,USD,2393
+TXN-10084,14,Android,Digital Wallet,Bank Gateway A,Success,None,000,46.42,USD,2676
+TXN-10085,15,Web,Bank Transfer,Bank Gateway A,Success,None,000,41.29,USD,2692
+TXN-10086,19,Web,Digital Wallet,Clearing Node C,Success,None,000,112.06,USD,2973
+TXN-10087,18,Android,Bank Transfer,Bank Gateway A,Success,None,000,69.67,USD,3570
+TXN-10088,21,iOS,Bank Transfer,Wallet Hub B,Success,None,000,34.58,USD,1456
+TXN-10089,16,Android,Digital Wallet,Wallet Hub B,Success,None,000,127.63,USD,3558
+TXN-10090,8,iOS,Digital Wallet,Bank Gateway A,Success,None,000,39.26,USD,1568
+TXN-10091,19,Android,Digital Wallet,Clearing Node C,Success,None,000,80.21,USD,3451
+TXN-10092,19,Android,Digital Wallet,Bank Gateway A,Success,None,000,83.19,USD,2132
+TXN-10093,17,Web,Bank Transfer,Bank Gateway A,Success,None,000,252.34,USD,2901
+TXN-10094,20,iOS,Digital Wallet,Clearing Node C,Success,None,000,101.1,USD,3537
+TXN-10095,17,iOS,Digital Wallet,Clearing Node C,Success,None,000,29.65,USD,3686
+TXN-10096,17,Web,Digital Wallet,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,187.33,USD,2861
+TXN-10097,16,Web,Bank Transfer,Clearing Node C,Success,None,000,184.72,USD,3273
+TXN-10098,2,Web,Bank Transfer,Wallet Hub B,Success,None,000,81.59,USD,2428
+TXN-10099,8,Web,Digital Wallet,Clearing Node C,Success,None,000,40.75,USD,2679
+TXN-10100,3,iOS,Bank Transfer,Bank Gateway A,Success,None,000,31.78,USD,3296
+TXN-10101,18,iOS,Digital Wallet,Wallet Hub B,Success,None,000,109.2,USD,3048
+TXN-10102,14,Android,Bank Transfer,Wallet Hub B,Success,None,000,132.05,USD,2018
+TXN-10103,17,Android,Bank Transfer,Wallet Hub B,Success,None,000,157.5,USD,4382
+TXN-10104,21,Web,Bank Transfer,Bank Gateway A,Success,None,000,80.99,USD,948
+TXN-10105,12,Web,Bank Transfer,Bank Gateway A,Success,None,000,27.45,USD,3172
+TXN-10106,16,Web,Digital Wallet,Bank Gateway A,Success,None,000,121.58,USD,3893
+TXN-10107,19,Android,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,129.01,USD,4212
+TXN-10108,11,Android,Digital Wallet,Bank Gateway A,Success,None,000,31.37,USD,2116
+TXN-10109,4,Android,Bank Transfer,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,67.34,USD,3880
+TXN-10110,14,Android,Digital Wallet,Bank Gateway A,Success,None,000,139.15,USD,770
+TXN-10111,9,Android,Digital Wallet,Wallet Hub B,Success,None,000,68.86,USD,1999
+TXN-10112,22,Android,Digital Wallet,Bank Gateway A,Success,None,000,85.02,USD,2649
+TXN-10113,20,Android,Bank Transfer,Clearing Node C,Success,None,000,53.16,USD,3882
+TXN-10114,18,Web,Bank Transfer,Wallet Hub B,Failed,App Version Bug,ERR_APP_400,106.85,USD,4633
+TXN-10115,20,Web,Bank Transfer,Clearing Node C,Success,None,000,82.74,USD,3379
+TXN-10116,20,Web,Digital Wallet,Wallet Hub B,Failed,Inter-Bank Sync Error,ERR_SYNC_502,49.65,USD,4666
+TXN-10117,10,Web,Digital Wallet,Clearing Node C,Success,None,000,55.15,USD,2895
+TXN-10118,21,Android,Digital Wallet,Bank Gateway A,Failed,Server Timeout,ERR_TMO_504,59.65,USD,2765
+TXN-10119,17,iOS,Bank Transfer,Bank Gateway A,Success,None,000,62.55,USD,3260
+TXN-10120,20,Android,Bank Transfer,Bank Gateway A,Success,None,000,47.7,USD,3414
+TXN-10121,21,iOS,Digital Wallet,Wallet Hub B,Success,None,000,48.69,USD,3022
+TXN-10122,14,Web,Bank Transfer,Clearing Node C,Success,None,000,231.78,USD,2892
+TXN-10123,8,Android,Bank Transfer,Bank Gateway A,Success,None,000,133.73,USD,2132
+TXN-10124,11,Web,Bank Transfer,Clearing Node C,Success,None,000,399.28,USD,2819
+TXN-10125,16,Android,Bank Transfer,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,176.16,USD,4053
+TXN-10126,20,Web,Digital Wallet,Bank Gateway A,Success,None,000,88.13,USD,2654
+TXN-10127,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,107.32,USD,4081
+TXN-10128,0,iOS,Bank Transfer,Clearing Node C,Success,None,000,156.14,USD,2542
+TXN-10129,17,iOS,Bank Transfer,Bank Gateway A,Success,None,000,122.54,USD,1323
+TXN-10130,16,Android,Bank Transfer,Bank Gateway A,Success,None,000,18.67,USD,2859
+TXN-10131,11,iOS,Digital Wallet,Bank Gateway A,Success,None,000,206.49,USD,2783
+TXN-10132,8,Android,Digital Wallet,Wallet Hub B,Success,None,000,150.6,USD,2297
+TXN-10133,15,iOS,Bank Transfer,Clearing Node C,Success,None,000,197.59,USD,3609
+TXN-10134,22,iOS,Bank Transfer,Clearing Node C,Success,None,000,128.59,USD,3630
+TXN-10135,14,Android,Bank Transfer,Wallet Hub B,Success,None,000,22.17,USD,2457
+TXN-10136,17,Android,Bank Transfer,Clearing Node C,Success,None,000,39.16,USD,3165
+TXN-10137,19,iOS,Bank Transfer,Bank Gateway A,Success,None,000,64.59,USD,4978
+TXN-10138,15,Android,Bank Transfer,Clearing Node C,Success,None,000,111.45,USD,2492
+TXN-10139,23,iOS,Digital Wallet,Bank Gateway A,Success,None,000,262.77,USD,2433
+TXN-10140,23,Android,Bank Transfer,Wallet Hub B,Success,None,000,85.28,USD,1933
+TXN-10141,12,Web,Digital Wallet,Bank Gateway A,Failed,Inter-Bank Sync Error,ERR_SYNC_502,86.02,USD,3655
+TXN-10142,17,Web,Digital Wallet,Clearing Node C,Success,None,000,22.32,USD,3211
+TXN-10143,14,Web,Bank Transfer,Clearing Node C,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,15.63,USD,2885
+TXN-10144,14,Web,Digital Wallet,Clearing Node C,Success,None,000,29.08,USD,2739
+TXN-10145,3,Web,Digital Wallet,Wallet Hub B,Success,None,000,44.61,USD,1729
+TXN-10146,18,iOS,Digital Wallet,Wallet Hub B,Success,None,000,74.08,USD,3196
+TXN-10147,17,Web,Digital Wallet,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,131.84,USD,3636
+TXN-10148,3,Web,Digital Wallet,Bank Gateway A,Success,None,000,25.01,USD,612
+TXN-10149,13,Web,Digital Wallet,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,67.6,USD,2669
+TXN-10150,21,Web,Bank Transfer,Clearing Node C,Failed,Inter-Bank Sync Error,ERR_SYNC_502,63.7,USD,2466
+TXN-10151,11,Android,Digital Wallet,Clearing Node C,Success,None,000,90.15,USD,1735
+TXN-10152,9,iOS,Digital Wallet,Wallet Hub B,Success,None,000,14.56,USD,2478
+TXN-10153,16,Web,Digital Wallet,Wallet Hub B,Success,None,000,165.19,USD,3336
+TXN-10154,23,Web,Bank Transfer,Wallet Hub B,Success,None,000,45.17,USD,2101
+TXN-10155,11,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,43.29,USD,4160
+TXN-10156,18,iOS,Bank Transfer,Bank Gateway A,Failed,Peak Hour Congestion,ERR_CONG_429,107.94,USD,4200
+TXN-10157,19,Android,Digital Wallet,Clearing Node C,Success,None,000,144.21,USD,2164
+TXN-10158,11,iOS,Bank Transfer,Wallet Hub B,Success,None,000,82.28,USD,2038
+TXN-10159,19,Android,Bank Transfer,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,113.5,USD,3717
+TXN-10160,15,Web,Digital Wallet,Wallet Hub B,Success,None,000,114.92,USD,3207
+TXN-10161,18,Web,Digital Wallet,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,39.89,USD,4145
+TXN-10162,18,iOS,Bank Transfer,Bank Gateway A,Success,None,000,80.27,USD,4040
+TXN-10163,17,iOS,Digital Wallet,Bank Gateway A,Success,None,000,37.63,USD,2094
+TXN-10164,6,Android,Bank Transfer,Bank Gateway A,Success,None,000,228.0,USD,2005
+TXN-10165,20,Android,Bank Transfer,Clearing Node C,Success,None,000,199.38,USD,4348
+TXN-10166,14,iOS,Bank Transfer,Wallet Hub B,Success,None,000,146.23,USD,2574
+TXN-10167,10,Android,Bank Transfer,Bank Gateway A,Success,None,000,74.08,USD,1544
+TXN-10168,3,iOS,Bank Transfer,Clearing Node C,Success,None,000,32.91,USD,2739
+TXN-10169,18,Android,Digital Wallet,Wallet Hub B,Success,None,000,261.12,USD,3507
+TXN-10170,19,iOS,Bank Transfer,Clearing Node C,Stuck / Pending,Server Timeout,ERR_TMO_504,79.95,USD,3142
+TXN-10171,1,iOS,Bank Transfer,Wallet Hub B,Success,None,000,63.05,USD,2375
+TXN-10172,17,iOS,Digital Wallet,Clearing Node C,Success,None,000,17.97,USD,3254
+TXN-10173,11,Android,Bank Transfer,Wallet Hub B,Success,None,000,79.01,USD,1988
+TXN-10174,18,Android,Digital Wallet,Bank Gateway A,Success,None,000,34.1,USD,3470
+TXN-10175,10,Android,Digital Wallet,Wallet Hub B,Success,None,000,38.49,USD,3349
+TXN-10176,19,iOS,Digital Wallet,Clearing Node C,Success,None,000,101.53,USD,4077
+TXN-10177,16,Android,Bank Transfer,Clearing Node C,Success,None,000,279.08,USD,2865
+TXN-10178,22,Android,Bank Transfer,Wallet Hub B,Success,None,000,146.84,USD,1505
+TXN-10179,9,iOS,Bank Transfer,Bank Gateway A,Success,None,000,44.57,USD,3150
+TXN-10180,15,Web,Digital Wallet,Bank Gateway A,Success,None,000,61.1,USD,3444
+TXN-10181,8,iOS,Bank Transfer,Wallet Hub B,Failed,App Version Bug,ERR_APP_400,26.21,USD,4693
+TXN-10182,22,Android,Digital Wallet,Wallet Hub B,Success,None,000,87.72,USD,2131
+TXN-10183,21,iOS,Bank Transfer,Clearing Node C,Success,None,000,69.67,USD,2196
+TXN-10184,12,Web,Digital Wallet,Bank Gateway A,Success,None,000,12.26,USD,2833
+TXN-10185,18,iOS,Bank Transfer,Wallet Hub B,Success,None,000,76.19,USD,2400
+TXN-10186,20,Android,Bank Transfer,Bank Gateway A,Success,None,000,81.21,USD,3047
+TXN-10187,17,Web,Bank Transfer,Wallet Hub B,Success,None,000,15.08,USD,3521
+TXN-10188,17,Android,Digital Wallet,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,183.09,USD,2940
+TXN-10189,11,Web,Digital Wallet,Bank Gateway A,Success,None,000,43.15,USD,2287
+TXN-10190,6,Web,Bank Transfer,Wallet Hub B,Success,None,000,30.34,USD,3233
+TXN-10191,21,iOS,Bank Transfer,Wallet Hub B,Success,None,000,191.4,USD,1178
+TXN-10192,21,iOS,Digital Wallet,Clearing Node C,Success,None,000,52.11,USD,3819
+TXN-10193,18,Android,Digital Wallet,Wallet Hub B,Success,None,000,31.19,USD,3316
+TXN-10194,15,iOS,Digital Wallet,Wallet Hub B,Success,None,000,51.58,USD,2404
+TXN-10195,15,iOS,Bank Transfer,Wallet Hub B,Success,None,000,100.18,USD,2323
+TXN-10196,19,Web,Digital Wallet,Clearing Node C,Failed,App Version Bug,ERR_APP_400,24.82,USD,2675
+TXN-10197,21,iOS,Bank Transfer,Bank Gateway A,Success,None,000,52.84,USD,1771
+TXN-10198,21,Web,Digital Wallet,Clearing Node C,Success,None,000,71.74,USD,1578
+TXN-10199,20,Web,Bank Transfer,Clearing Node C,Success,None,000,164.54,USD,3040
+TXN-10200,18,Web,Digital Wallet,Bank Gateway A,Success,None,000,13.26,USD,2994
+TXN-10201,5,Android,Digital Wallet,Clearing Node C,Success,None,000,72.92,USD,2494
+TXN-10202,9,Android,Digital Wallet,Bank Gateway A,Success,None,000,79.14,USD,1753
+TXN-10203,21,Android,Digital Wallet,Clearing Node C,Success,None,000,94.38,USD,1594
+TXN-10204,18,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,31.66,USD,2822
+TXN-10205,0,Android,Bank Transfer,Wallet Hub B,Success,None,000,82.04,USD,1505
+TXN-10206,7,Android,Digital Wallet,Clearing Node C,Success,None,000,392.87,USD,3699
+TXN-10207,18,iOS,Digital Wallet,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,51.0,USD,4492
+TXN-10208,0,Android,Digital Wallet,Clearing Node C,Success,None,000,51.91,USD,3197
+TXN-10209,9,Android,Bank Transfer,Clearing Node C,Success,None,000,111.9,USD,1755
+TXN-10210,17,Web,Digital Wallet,Wallet Hub B,Success,None,000,78.57,USD,4875
+TXN-10211,19,Web,Bank Transfer,Clearing Node C,Success,None,000,50.32,USD,3826
+TXN-10212,18,Web,Digital Wallet,Wallet Hub B,Success,None,000,83.49,USD,2419
+TXN-10213,11,Web,Digital Wallet,Wallet Hub B,Failed,App Version Bug,ERR_APP_400,32.1,USD,2921
+TXN-10214,19,Web,Bank Transfer,Wallet Hub B,Success,None,000,424.38,USD,3196
+TXN-10215,11,Web,Digital Wallet,Wallet Hub B,Success,None,000,144.69,USD,2619
+TXN-10216,15,Android,Bank Transfer,Bank Gateway A,Success,None,000,171.66,USD,3871
+TXN-10217,19,Web,Bank Transfer,Bank Gateway A,Success,None,000,28.31,USD,3014
+TXN-10218,18,Web,Digital Wallet,Clearing Node C,Success,None,000,48.15,USD,3327
+TXN-10219,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,88.3,USD,2207
+TXN-10220,18,Android,Digital Wallet,Bank Gateway A,Failed,Peak Hour Congestion,ERR_CONG_429,237.8,USD,5248
+TXN-10221,17,Android,Digital Wallet,Clearing Node C,Success,None,000,15.28,USD,2904
+TXN-10222,6,Android,Bank Transfer,Clearing Node C,Success,None,000,78.0,USD,1891
+TXN-10223,15,Web,Bank Transfer,Clearing Node C,Success,None,000,322.44,USD,2129
+TXN-10224,13,Web,Bank Transfer,Bank Gateway A,Success,None,000,120.34,USD,2414
+TXN-10225,11,Web,Bank Transfer,Bank Gateway A,Success,None,000,56.83,USD,2563
+TXN-10226,23,iOS,Digital Wallet,Clearing Node C,Success,None,000,69.48,USD,956
+TXN-10227,16,Web,Digital Wallet,Wallet Hub B,Success,None,000,28.98,USD,5791
+TXN-10228,21,iOS,Bank Transfer,Clearing Node C,Success,None,000,314.91,USD,1039
+TXN-10229,18,Android,Digital Wallet,Wallet Hub B,Success,None,000,84.82,USD,3907
+TXN-10230,20,Web,Digital Wallet,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,87.13,USD,4792
+TXN-10231,17,iOS,Digital Wallet,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,20.4,USD,2350
+TXN-10232,17,iOS,Digital Wallet,Clearing Node C,Success,None,000,262.83,USD,4488
+TXN-10233,17,Web,Bank Transfer,Clearing Node C,Success,None,000,209.1,USD,3270
+TXN-10234,10,Android,Bank Transfer,Bank Gateway A,Success,None,000,40.62,USD,1633
+TXN-10235,19,Android,Digital Wallet,Wallet Hub B,Failed,App Version Bug,ERR_APP_400,156.44,USD,3899
+TXN-10236,13,Android,Bank Transfer,Bank Gateway A,Failed,Inter-Bank Sync Error,ERR_SYNC_502,133.2,USD,3714
+TXN-10237,2,iOS,Bank Transfer,Bank Gateway A,Success,None,000,165.61,USD,2459
+TXN-10238,18,iOS,Bank Transfer,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,106.43,USD,4813
+TXN-10239,10,iOS,Digital Wallet,Bank Gateway A,Success,None,000,38.44,USD,3311
+TXN-10240,22,iOS,Digital Wallet,Clearing Node C,Success,None,000,81.92,USD,3485
+TXN-10241,22,Android,Digital Wallet,Wallet Hub B,Success,None,000,25.04,USD,3307
+TXN-10242,22,Web,Bank Transfer,Clearing Node C,Success,None,000,82.18,USD,2535
+TXN-10243,15,iOS,Digital Wallet,Bank Gateway A,Success,None,000,93.21,USD,1936
+TXN-10244,1,iOS,Digital Wallet,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,72.38,USD,2435
+TXN-10245,22,Android,Bank Transfer,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,132.75,USD,4632
+TXN-10246,16,Web,Digital Wallet,Clearing Node C,Success,None,000,122.0,USD,4644
+TXN-10247,23,Web,Digital Wallet,Bank Gateway A,Success,None,000,133.58,USD,2693
+TXN-10248,23,Android,Bank Transfer,Wallet Hub B,Success,None,000,21.9,USD,2298
+TXN-10249,20,Android,Bank Transfer,Wallet Hub B,Success,None,000,41.82,USD,3686
+TXN-10250,14,Web,Bank Transfer,Clearing Node C,Success,None,000,118.77,USD,1574
+TXN-10251,16,iOS,Digital Wallet,Wallet Hub B,Success,None,000,159.3,USD,3141
+TXN-10252,20,Web,Digital Wallet,Bank Gateway A,Failed,App Version Bug,ERR_APP_400,124.66,USD,3884
+TXN-10253,14,Android,Digital Wallet,Clearing Node C,Success,None,000,118.51,USD,2191
+TXN-10254,10,iOS,Bank Transfer,Bank Gateway A,Success,None,000,66.73,USD,1244
+TXN-10255,17,iOS,Bank Transfer,Bank Gateway A,Success,None,000,74.99,USD,3409
+TXN-10256,22,Android,Digital Wallet,Wallet Hub B,Success,None,000,181.7,USD,1160
+TXN-10257,19,Android,Digital Wallet,Clearing Node C,Success,None,000,94.75,USD,2709
+TXN-10258,17,Android,Bank Transfer,Clearing Node C,Success,None,000,156.46,USD,3356
+TXN-10259,6,Web,Bank Transfer,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,64.09,USD,4026
+TXN-10260,18,Web,Bank Transfer,Bank Gateway A,Success,None,000,136.13,USD,4889
+TXN-10261,23,iOS,Bank Transfer,Bank Gateway A,Failed,Server Timeout,ERR_TMO_504,35.51,USD,3655
+TXN-10262,9,Android,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,205.88,USD,3227
+TXN-10263,17,iOS,Bank Transfer,Bank Gateway A,Success,None,000,77.4,USD,2483
+TXN-10264,21,iOS,Digital Wallet,Clearing Node C,Failed,App Version Bug,ERR_APP_400,236.94,USD,2528
+TXN-10265,19,iOS,Digital Wallet,Clearing Node C,Success,None,000,135.53,USD,3767
+TXN-10266,19,iOS,Digital Wallet,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,170.85,USD,3383
+TXN-10267,19,Android,Bank Transfer,Wallet Hub B,Success,None,000,73.19,USD,3350
+TXN-10268,15,iOS,Bank Transfer,Clearing Node C,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,243.97,USD,3570
+TXN-10269,14,Android,Bank Transfer,Clearing Node C,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,171.43,USD,2406
+TXN-10270,20,Android,Bank Transfer,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,82.45,USD,3873
+TXN-10271,20,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,142.0,USD,3643
+TXN-10272,20,Android,Bank Transfer,Wallet Hub B,Success,None,000,85.22,USD,3547
+TXN-10273,22,Web,Bank Transfer,Clearing Node C,Success,None,000,66.48,USD,3038
+TXN-10274,17,Android,Digital Wallet,Wallet Hub B,Success,None,000,68.21,USD,3643
+TXN-10275,17,Android,Bank Transfer,Clearing Node C,Success,None,000,47.6,USD,3549
+TXN-10276,20,Android,Digital Wallet,Bank Gateway A,Success,None,000,66.64,USD,1521
+TXN-10277,18,Web,Digital Wallet,Wallet Hub B,Success,None,000,147.62,USD,4417
+TXN-10278,19,Web,Digital Wallet,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,46.69,USD,3689
+TXN-10279,20,iOS,Digital Wallet,Clearing Node C,Success,None,000,85.59,USD,3224
+TXN-10280,21,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,85.45,USD,3116
+TXN-10281,15,Web,Digital Wallet,Wallet Hub B,Success,None,000,58.15,USD,1937
+TXN-10282,15,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,35.61,USD,3047
+TXN-10283,6,Web,Digital Wallet,Wallet Hub B,Failed,App Version Bug,ERR_APP_400,74.64,USD,926
+TXN-10284,17,iOS,Bank Transfer,Bank Gateway A,Success,None,000,62.99,USD,2269
+TXN-10285,3,Web,Bank Transfer,Clearing Node C,Success,None,000,25.47,USD,1347
+TXN-10286,16,Android,Bank Transfer,Wallet Hub B,Success,None,000,57.97,USD,4276
+TXN-10287,17,Android,Bank Transfer,Wallet Hub B,Success,None,000,105.84,USD,3053
+TXN-10288,14,Web,Digital Wallet,Bank Gateway A,Success,None,000,357.04,USD,2122
+TXN-10289,18,Web,Bank Transfer,Bank Gateway A,Success,None,000,96.92,USD,3145
+TXN-10290,3,Android,Digital Wallet,Wallet Hub B,Success,None,000,245.11,USD,3128
+TXN-10291,3,Android,Bank Transfer,Clearing Node C,Success,None,000,53.87,USD,1843
+TXN-10292,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,135.31,USD,4306
+TXN-10293,15,Android,Bank Transfer,Bank Gateway A,Success,None,000,26.4,USD,3206
+TXN-10294,8,Android,Digital Wallet,Bank Gateway A,Success,None,000,41.64,USD,3561
+TXN-10295,17,Web,Bank Transfer,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,82.74,USD,3394
+TXN-10296,20,Android,Digital Wallet,Wallet Hub B,Success,None,000,58.38,USD,3435
+TXN-10297,11,iOS,Digital Wallet,Wallet Hub B,Failed,Inter-Bank Sync Error,ERR_SYNC_502,34.76,USD,3081
+TXN-10298,18,Android,Bank Transfer,Wallet Hub B,Success,None,000,50.15,USD,3906
+TXN-10299,5,Web,Bank Transfer,Clearing Node C,Success,None,000,34.96,USD,2229
+TXN-10300,3,Web,Bank Transfer,Clearing Node C,Success,None,000,63.86,USD,478
+TXN-10301,17,Android,Digital Wallet,Wallet Hub B,Success,None,000,132.75,USD,5159
+TXN-10302,17,Web,Bank Transfer,Clearing Node C,Success,None,000,60.51,USD,3336
+TXN-10303,18,iOS,Digital Wallet,Bank Gateway A,Success,None,000,111.09,USD,3367
+TXN-10304,19,iOS,Digital Wallet,Bank Gateway A,Success,None,000,169.99,USD,2464
+TXN-10305,23,Android,Bank Transfer,Bank Gateway A,Success,None,000,126.3,USD,2937
+TXN-10306,17,Android,Bank Transfer,Wallet Hub B,Success,None,000,74.79,USD,3679
+TXN-10307,14,Android,Digital Wallet,Bank Gateway A,Success,None,000,114.88,USD,2905
+TXN-10308,20,Web,Digital Wallet,Clearing Node C,Success,None,000,47.93,USD,3084
+TXN-10309,13,iOS,Digital Wallet,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,39.74,USD,3983
+TXN-10310,16,iOS,Bank Transfer,Clearing Node C,Success,None,000,29.37,USD,3822
+TXN-10311,5,Web,Digital Wallet,Bank Gateway A,Success,None,000,292.42,USD,3728
+TXN-10312,2,iOS,Bank Transfer,Bank Gateway A,Failed,Inter-Bank Sync Error,ERR_SYNC_502,76.57,USD,3174
+TXN-10313,23,Android,Digital Wallet,Bank Gateway A,Success,None,000,88.5,USD,2530
+TXN-10314,20,Android,Digital Wallet,Wallet Hub B,Success,None,000,225.29,USD,3183
+TXN-10315,19,Android,Bank Transfer,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,82.47,USD,4234
+TXN-10316,16,iOS,Digital Wallet,Wallet Hub B,Success,None,000,448.33,USD,2885
+TXN-10317,10,Android,Bank Transfer,Wallet Hub B,Success,None,000,52.88,USD,2529
+TXN-10318,9,Web,Bank Transfer,Bank Gateway A,Success,None,000,75.12,USD,2514
+TXN-10319,12,Web,Digital Wallet,Wallet Hub B,Success,None,000,22.3,USD,2541
+TXN-10320,17,iOS,Bank Transfer,Wallet Hub B,Success,None,000,202.68,USD,4319
+TXN-10321,19,Web,Bank Transfer,Bank Gateway A,Success,None,000,94.07,USD,4453
+TXN-10322,18,Web,Digital Wallet,Wallet Hub B,Success,None,000,38.49,USD,3847
+TXN-10323,13,iOS,Bank Transfer,Bank Gateway A,Success,None,000,89.02,USD,3025
+TXN-10324,22,Android,Bank Transfer,Bank Gateway A,Failed,Inter-Bank Sync Error,ERR_SYNC_502,212.67,USD,3345
+TXN-10325,19,Android,Bank Transfer,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,97.84,USD,4016
+TXN-10326,17,Android,Digital Wallet,Bank Gateway A,Success,None,000,108.65,USD,4192
+TXN-10327,18,iOS,Bank Transfer,Wallet Hub B,Success,None,000,100.72,USD,3236
+TXN-10328,16,Web,Digital Wallet,Bank Gateway A,Success,None,000,272.81,USD,3576
+TXN-10329,12,Android,Digital Wallet,Bank Gateway A,Success,None,000,55.3,USD,2524
+TXN-10330,15,Android,Bank Transfer,Wallet Hub B,Success,None,000,85.53,USD,2737
+TXN-10331,19,iOS,Bank Transfer,Wallet Hub B,Success,None,000,72.84,USD,2172
+TXN-10332,1,Android,Bank Transfer,Clearing Node C,Failed,Peak Hour Congestion,ERR_CONG_429,84.65,USD,1844
+TXN-10333,8,iOS,Digital Wallet,Wallet Hub B,Success,None,000,74.08,USD,3918
+TXN-10334,3,Web,Bank Transfer,Wallet Hub B,Success,None,000,56.37,USD,2257
+TXN-10335,3,iOS,Bank Transfer,Clearing Node C,Success,None,000,206.36,USD,2265
+TXN-10336,20,iOS,Bank Transfer,Wallet Hub B,Success,None,000,232.78,USD,1691
+TXN-10337,19,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,84.47,USD,4815
+TXN-10338,16,iOS,Bank Transfer,Wallet Hub B,Success,None,000,71.27,USD,4065
+TXN-10339,6,Web,Digital Wallet,Wallet Hub B,Success,None,000,99.7,USD,1771
+TXN-10340,17,Web,Digital Wallet,Clearing Node C,Success,None,000,84.67,USD,3358
+TXN-10341,16,Android,Bank Transfer,Wallet Hub B,Success,None,000,32.33,USD,4562
+TXN-10342,10,Web,Bank Transfer,Wallet Hub B,Success,None,000,39.88,USD,2614
+TXN-10343,16,Web,Bank Transfer,Clearing Node C,Success,None,000,71.04,USD,1407
+TXN-10344,16,Android,Bank Transfer,Bank Gateway A,Success,None,000,117.64,USD,3373
+TXN-10345,18,Web,Digital Wallet,Clearing Node C,Success,None,000,24.13,USD,3187
+TXN-10346,18,iOS,Bank Transfer,Bank Gateway A,Success,None,000,197.89,USD,2733
+TXN-10347,3,iOS,Digital Wallet,Clearing Node C,Success,None,000,241.63,USD,1773
+TXN-10348,15,Android,Digital Wallet,Clearing Node C,Success,None,000,58.07,USD,3187
+TXN-10349,18,Android,Bank Transfer,Wallet Hub B,Success,None,000,161.73,USD,2803
+TXN-10350,17,Android,Digital Wallet,Bank Gateway A,Success,None,000,23.12,USD,3169
+TXN-10351,20,iOS,Digital Wallet,Wallet Hub B,Failed,Inter-Bank Sync Error,ERR_SYNC_502,29.89,USD,4174
+TXN-10352,18,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,162.55,USD,4230
+TXN-10353,9,iOS,Digital Wallet,Clearing Node C,Failed,Inter-Bank Sync Error,ERR_SYNC_502,115.98,USD,2112
+TXN-10354,4,Android,Bank Transfer,Clearing Node C,Success,None,000,52.51,USD,3062
+TXN-10355,18,Web,Bank Transfer,Bank Gateway A,Success,None,000,89.96,USD,2997
+TXN-10356,2,Web,Digital Wallet,Wallet Hub B,Success,None,000,70.13,USD,2072
+TXN-10357,18,iOS,Bank Transfer,Wallet Hub B,Success,None,000,61.24,USD,4925
+TXN-10358,22,Android,Bank Transfer,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,24.59,USD,5672
+TXN-10359,17,iOS,Bank Transfer,Wallet Hub B,Success,None,000,58.52,USD,5043
+TXN-10360,16,Web,Bank Transfer,Clearing Node C,Success,None,000,44.51,USD,3287
+TXN-10361,18,iOS,Bank Transfer,Clearing Node C,Success,None,000,25.03,USD,3937
+TXN-10362,16,iOS,Digital Wallet,Clearing Node C,Success,None,000,246.57,USD,1970
+TXN-10363,17,Android,Bank Transfer,Clearing Node C,Success,None,000,128.97,USD,2747
+TXN-10364,22,Android,Bank Transfer,Clearing Node C,Success,None,000,125.38,USD,1586
+TXN-10365,16,Web,Bank Transfer,Wallet Hub B,Success,None,000,49.63,USD,4613
+TXN-10366,23,iOS,Bank Transfer,Wallet Hub B,Success,None,000,261.54,USD,950
+TXN-10367,21,iOS,Digital Wallet,Wallet Hub B,Success,None,000,51.67,USD,3095
+TXN-10368,10,iOS,Digital Wallet,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,59.27,USD,3634
+TXN-10369,4,Web,Digital Wallet,Clearing Node C,Failed,App Version Bug,ERR_APP_400,168.57,USD,2813
+TXN-10370,7,Web,Digital Wallet,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,228.92,USD,2954
+TXN-10371,1,Android,Bank Transfer,Clearing Node C,Stuck / Pending,Server Timeout,ERR_TMO_504,86.51,USD,1986
+TXN-10372,6,Android,Digital Wallet,Bank Gateway A,Success,None,000,34.04,USD,1755
+TXN-10373,19,Android,Bank Transfer,Wallet Hub B,Success,None,000,78.63,USD,3027
+TXN-10374,4,iOS,Bank Transfer,Wallet Hub B,Success,None,000,208.28,USD,1364
+TXN-10375,14,iOS,Bank Transfer,Clearing Node C,Success,None,000,56.04,USD,2908
+TXN-10376,20,Android,Bank Transfer,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,55.89,USD,4949
+TXN-10377,2,iOS,Bank Transfer,Wallet Hub B,Success,None,000,151.15,USD,2041
+TXN-10378,20,Android,Digital Wallet,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,183.1,USD,3510
+TXN-10379,13,Web,Digital Wallet,Bank Gateway A,Success,None,000,196.92,USD,2447
+TXN-10380,8,Android,Digital Wallet,Bank Gateway A,Success,None,000,71.05,USD,1947
+TXN-10381,19,Web,Digital Wallet,Bank Gateway A,Success,None,000,64.42,USD,3626
+TXN-10382,18,iOS,Bank Transfer,Clearing Node C,Failed,App Version Bug,ERR_APP_400,51.14,USD,4261
+TXN-10383,21,Android,Digital Wallet,Wallet Hub B,Success,None,000,75.61,USD,1893
+TXN-10384,19,iOS,Bank Transfer,Clearing Node C,Success,None,000,32.64,USD,2535
+TXN-10385,20,Web,Digital Wallet,Clearing Node C,Success,None,000,31.14,USD,3860
+TXN-10386,13,Web,Bank Transfer,Wallet Hub B,Success,None,000,104.27,USD,2900
+TXN-10387,10,Web,Bank Transfer,Bank Gateway A,Success,None,000,44.34,USD,1106
+TXN-10388,19,iOS,Digital Wallet,Bank Gateway A,Success,None,000,35.31,USD,4246
+TXN-10389,20,iOS,Bank Transfer,Clearing Node C,Success,None,000,104.22,USD,3002
+TXN-10390,23,iOS,Bank Transfer,Bank Gateway A,Success,None,000,61.03,USD,2988
+TXN-10391,16,iOS,Digital Wallet,Clearing Node C,Success,None,000,214.17,USD,2902
+TXN-10392,15,Web,Bank Transfer,Clearing Node C,Success,None,000,153.57,USD,3704
+TXN-10393,20,Web,Digital Wallet,Wallet Hub B,Success,None,000,40.2,USD,3414
+TXN-10394,15,Android,Digital Wallet,Wallet Hub B,Success,None,000,109.06,USD,1777
+TXN-10395,22,Android,Digital Wallet,Wallet Hub B,Success,None,000,210.86,USD,2714
+TXN-10396,20,iOS,Bank Transfer,Clearing Node C,Success,None,000,23.87,USD,3838
+TXN-10397,16,Web,Bank Transfer,Wallet Hub B,Failed,Peak Hour Congestion,ERR_CONG_429,94.41,USD,3307
+TXN-10398,19,Web,Bank Transfer,Bank Gateway A,Success,None,000,93.12,USD,4443
+TXN-10399,19,Web,Digital Wallet,Bank Gateway A,Success,None,000,110.4,USD,2714
+TXN-10400,7,Android,Bank Transfer,Clearing Node C,Success,None,000,103.18,USD,2364
+TXN-10401,21,Android,Digital Wallet,Clearing Node C,Success,None,000,55.49,USD,2134
+TXN-10402,17,Web,Digital Wallet,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,69.71,USD,4612
+TXN-10403,20,Web,Bank Transfer,Clearing Node C,Success,None,000,147.4,USD,4166
+TXN-10404,14,Web,Digital Wallet,Clearing Node C,Success,None,000,122.42,USD,2083
+TXN-10405,21,Android,Bank Transfer,Bank Gateway A,Success,None,000,110.5,USD,1998
+TXN-10406,16,Web,Bank Transfer,Bank Gateway A,Success,None,000,29.47,USD,2376
+TXN-10407,1,Web,Bank Transfer,Wallet Hub B,Success,None,000,148.88,USD,3194
+TXN-10408,21,iOS,Bank Transfer,Clearing Node C,Success,None,000,78.73,USD,2875
+TXN-10409,6,iOS,Bank Transfer,Clearing Node C,Success,None,000,69.68,USD,607
+TXN-10410,14,Android,Digital Wallet,Bank Gateway A,Success,None,000,49.35,USD,2741
+TXN-10411,22,Web,Digital Wallet,Clearing Node C,Success,None,000,217.74,USD,1866
+TXN-10412,22,Web,Digital Wallet,Bank Gateway A,Failed,App Version Bug,ERR_APP_400,92.29,USD,2751
+TXN-10413,17,iOS,Bank Transfer,Wallet Hub B,Success,None,000,187.9,USD,3715
+TXN-10414,18,Android,Bank Transfer,Bank Gateway A,Success,None,000,660.18,USD,3390
+TXN-10415,16,iOS,Bank Transfer,Clearing Node C,Success,None,000,293.49,USD,3580
+TXN-10416,14,iOS,Digital Wallet,Wallet Hub B,Success,None,000,202.82,USD,650
+TXN-10417,15,iOS,Bank Transfer,Bank Gateway A,Success,None,000,17.09,USD,2264
+TXN-10418,18,iOS,Digital Wallet,Bank Gateway A,Success,None,000,58.72,USD,3665
+TXN-10419,19,Web,Digital Wallet,Wallet Hub B,Success,None,000,157.32,USD,3785
+TXN-10420,20,Web,Bank Transfer,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,48.39,USD,4726
+TXN-10421,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,73.85,USD,2763
+TXN-10422,6,Android,Digital Wallet,Clearing Node C,Success,None,000,64.24,USD,2720
+TXN-10423,17,Android,Bank Transfer,Bank Gateway A,Success,None,000,122.92,USD,2341
+TXN-10424,3,Android,Digital Wallet,Wallet Hub B,Failed,Peak Hour Congestion,ERR_CONG_429,45.61,USD,3102
+TXN-10425,17,Android,Bank Transfer,Bank Gateway A,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,53.2,USD,3080
+TXN-10426,16,iOS,Bank Transfer,Wallet Hub B,Success,None,000,66.49,USD,3857
+TXN-10427,21,Web,Digital Wallet,Wallet Hub B,Failed,Inter-Bank Sync Error,ERR_SYNC_502,232.83,USD,2578
+TXN-10428,15,Android,Bank Transfer,Clearing Node C,Success,None,000,20.48,USD,1998
+TXN-10429,8,iOS,Digital Wallet,Wallet Hub B,Success,None,000,186.21,USD,1563
+TXN-10430,9,Android,Bank Transfer,Wallet Hub B,Success,None,000,48.85,USD,2283
+TXN-10431,19,Android,Digital Wallet,Clearing Node C,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,174.16,USD,5040
+TXN-10432,18,iOS,Digital Wallet,Wallet Hub B,Success,None,000,108.93,USD,2461
+TXN-10433,7,Web,Bank Transfer,Clearing Node C,Success,None,000,50.85,USD,3540
+TXN-10434,5,Web,Digital Wallet,Clearing Node C,Success,None,000,49.6,USD,2179
+TXN-10435,19,iOS,Bank Transfer,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,60.31,USD,3980
+TXN-10436,4,Web,Bank Transfer,Wallet Hub B,Success,None,000,75.87,USD,2691
+TXN-10437,20,iOS,Bank Transfer,Bank Gateway A,Success,None,000,88.19,USD,2347
+TXN-10438,19,iOS,Digital Wallet,Clearing Node C,Success,None,000,97.6,USD,2340
+TXN-10439,5,iOS,Digital Wallet,Bank Gateway A,Success,None,000,75.77,USD,1802
+TXN-10440,5,Web,Bank Transfer,Wallet Hub B,Success,None,000,464.25,USD,2693
+TXN-10441,23,iOS,Bank Transfer,Bank Gateway A,Failed,App Version Bug,ERR_APP_400,34.71,USD,2359
+TXN-10442,15,Android,Digital Wallet,Clearing Node C,Success,None,000,77.63,USD,2555
+TXN-10443,15,Web,Bank Transfer,Bank Gateway A,Success,None,000,84.15,USD,1859
+TXN-10444,20,Web,Bank Transfer,Clearing Node C,Success,None,000,60.11,USD,2940
+TXN-10445,22,Web,Digital Wallet,Wallet Hub B,Failed,Peak Hour Congestion,ERR_CONG_429,68.83,USD,2386
+TXN-10446,23,Web,Bank Transfer,Wallet Hub B,Success,None,000,131.4,USD,3934
+TXN-10447,19,Android,Digital Wallet,Clearing Node C,Success,None,000,219.49,USD,2671
+TXN-10448,15,Web,Bank Transfer,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,157.63,USD,3942
+TXN-10449,5,Web,Digital Wallet,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,37.04,USD,2208
+TXN-10450,20,iOS,Bank Transfer,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,90.7,USD,3839
+TXN-10451,17,Web,Bank Transfer,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,215.46,USD,2917
+TXN-10452,16,Android,Digital Wallet,Clearing Node C,Success,None,000,50.62,USD,3457
+TXN-10453,21,Android,Bank Transfer,Bank Gateway A,Success,None,000,65.22,USD,2866
+TXN-10454,8,Android,Digital Wallet,Bank Gateway A,Success,None,000,77.5,USD,2926
+TXN-10455,17,Android,Bank Transfer,Wallet Hub B,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,57.37,USD,4843
+TXN-10456,1,Web,Digital Wallet,Bank Gateway A,Success,None,000,34.3,USD,2823
+TXN-10457,16,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Peak Hour Congestion,ERR_CONG_429,66.31,USD,3352
+TXN-10458,3,Android,Digital Wallet,Wallet Hub B,Success,None,000,84.97,USD,2637
+TXN-10459,8,Android,Digital Wallet,Wallet Hub B,Success,None,000,53.02,USD,1196
+TXN-10460,8,Web,Bank Transfer,Bank Gateway A,Success,None,000,50.94,USD,3658
+TXN-10461,18,Android,Bank Transfer,Clearing Node C,Failed,Server Timeout,ERR_TMO_504,110.48,USD,5474
+TXN-10462,19,iOS,Digital Wallet,Wallet Hub B,Failed,Server Timeout,ERR_TMO_504,89.8,USD,3623
+TXN-10463,18,Android,Digital Wallet,Clearing Node C,Success,None,000,61.82,USD,3571
+TXN-10464,23,Android,Digital Wallet,Bank Gateway A,Success,None,000,43.91,USD,1812
+TXN-10465,15,iOS,Bank Transfer,Wallet Hub B,Success,None,000,39.49,USD,1713
+TXN-10466,14,iOS,Bank Transfer,Clearing Node C,Success,None,000,43.09,USD,2350
+TXN-10467,20,Web,Bank Transfer,Wallet Hub B,Stuck / Pending,Server Timeout,ERR_TMO_504,26.78,USD,4345
+TXN-10468,11,Web,Bank Transfer,Bank Gateway A,Success,None,000,191.76,USD,1111
+TXN-10469,23,iOS,Digital Wallet,Clearing Node C,Success,None,000,57.4,USD,2976
+TXN-10470,1,iOS,Digital Wallet,Bank Gateway A,Stuck / Pending,Server Timeout,ERR_TMO_504,86.06,USD,2000
+TXN-10471,23,Web,Digital Wallet,Bank Gateway A,Success,None,000,122.85,USD,3463
+TXN-10472,3,Android,Bank Transfer,Wallet Hub B,Success,None,000,266.12,USD,2516
+TXN-10473,21,iOS,Bank Transfer,Clearing Node C,Success,None,000,46.31,USD,2261
+TXN-10474,17,Web,Bank Transfer,Bank Gateway A,Success,None,000,130.95,USD,3465
+TXN-10475,23,Android,Digital Wallet,Bank Gateway A,Success,None,000,91.25,USD,1112
+TXN-10476,4,iOS,Digital Wallet,Clearing Node C,Success,None,000,60.21,USD,3008
+TXN-10477,17,Android,Bank Transfer,Bank Gateway A,Success,None,000,119.21,USD,4180
+TXN-10478,23,Web,Digital Wallet,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,61.69,USD,3799
+TXN-10479,17,iOS,Bank Transfer,Clearing Node C,Success,None,000,102.21,USD,4141
+TXN-10480,18,Android,Bank Transfer,Clearing Node C,Success,None,000,70.83,USD,5795
+TXN-10481,19,iOS,Digital Wallet,Clearing Node C,Success,None,000,51.44,USD,3637
+TXN-10482,16,Android,Bank Transfer,Clearing Node C,Success,None,000,10.0,USD,3352
+TXN-10483,18,Web,Digital Wallet,Wallet Hub B,Success,None,000,201.78,USD,3699
+TXN-10484,18,Web,Bank Transfer,Clearing Node C,Success,None,000,27.51,USD,3647
+TXN-10485,21,iOS,Digital Wallet,Wallet Hub B,Success,None,000,11.91,USD,1799
+TXN-10486,3,Android,Digital Wallet,Wallet Hub B,Failed,Peak Hour Congestion,ERR_CONG_429,217.61,USD,2680
+TXN-10487,13,iOS,Digital Wallet,Wallet Hub B,Success,None,000,135.63,USD,1458
+TXN-10488,22,iOS,Bank Transfer,Bank Gateway A,Success,None,000,59.75,USD,2191
+TXN-10489,21,Android,Bank Transfer,Wallet Hub B,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,151.16,USD,3692
+TXN-10490,16,Android,Digital Wallet,Wallet Hub B,Success,None,000,190.75,USD,3193
+TXN-10491,18,Android,Digital Wallet,Bank Gateway A,Success,None,000,132.27,USD,3272
+TXN-10492,13,Web,Bank Transfer,Bank Gateway A,Success,None,000,96.07,USD,1183
+TXN-10493,10,iOS,Bank Transfer,Bank Gateway A,Success,None,000,82.82,USD,2196
+TXN-10494,16,iOS,Bank Transfer,Clearing Node C,Success,None,000,80.99,USD,3433
+TXN-10495,15,Web,Digital Wallet,Bank Gateway A,Success,None,000,48.24,USD,2862
+TXN-10496,18,Android,Bank Transfer,Bank Gateway A,Stuck / Pending,Inter-Bank Sync Error,ERR_SYNC_502,26.51,USD,3141
+TXN-10497,4,Web,Bank Transfer,Wallet Hub B,Success,None,000,74.2,USD,2931
+TXN-10498,23,Web,Digital Wallet,Bank Gateway A,Success,None,000,14.8,USD,3199
+TXN-10499,23,Web,Bank Transfer,Clearing Node C,Success,None,000,74.5,USD,1349
